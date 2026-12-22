@@ -1,18 +1,15 @@
 # GPO Auditor
 
-Python auditing and reporting tool for Microsoft Active Directory Group Policy Objects (GPOs).
+Modular Active Directory Group Policy auditing, security analysis, change tracking and reports.
 
-## Features
+## Running locally
 
-- Group Policy inventory and security analysis
-- HTML dashboard and formatted Excel reporting
-- Change tracking between scans
-- Logging, diagnostics and optional notifications
+```sh
+python -m gpo_auditor.main --help
+```
 
-## Repository layout
+Configure LDAP/TLS using the example configuration; prefer read-only credentials and keep generated reports private.
 
-The current `main` branch contains [gporeportv4.py](gporeportv4.py), the original single-file implementation. A modular refactor is being developed separately; it is not part of the current main implementation.
+## Security
 
-## Usage notes
-
-The tool requires access to an authorised Active Directory environment and the dependencies imported by the script (including LDAP and reporting libraries). Review the source, configure a suitably scoped account and validate reports in a lab before operational use. Do not include live credentials or confidential directory exports in the repository.
+Configure placeholders locally; never commit secrets, generated reports or customer files. This source snapshot has undergone static review; integration and production tests have not been run.

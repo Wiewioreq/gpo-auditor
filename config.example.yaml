@@ -1,0 +1,16 @@
+# Copy to config.yaml and replace all example domain settings.
+ad:
+  server: 'ldaps://dc01.example.invalid:636'
+  user: 'recipient@example.invalid'
+  password: ""
+  base_dn: 'DC=example,DC=invalid'
+  ldap_ou_base: 'DC=example,DC=invalid'
+  allow_insecure_ldap: false
+  tls:
+    validate: true
+paths:
+  sysvol: '\\example.invalid\SYSVOL\example.invalid\Policies'
+  output_dir: './Reports'
+notifications:
+  enabled: false
+options: {}
